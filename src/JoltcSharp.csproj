@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- JoltcSharp — a minimal, Unity-AND-modern-.NET-compatible C# binding over the
+       native `joltc` C API of Jolt Physics. Targets netstandard2.1 + classic [DllImport]
+       (NOT [LibraryImport]) so the SAME assembly runs in: Unity 6 (Mono editor + IL2CPP
+       player), modern .NET (net8/9/10) headless servers/tools, and any other .NET client.
+       See README.md / PLAN.md. MIT, like Jolt + JoltPhysicsSharp (which we crib signatures
+       from). -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>JoltcSharp</AssemblyName>
+    <RootNamespace>JoltcSharp</RootNamespace>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Linchpin proof: a MODERN .NET (net9) host consuming the netstandard2.1 JoltcSharp
+       binding, loading the native joltc via classic DllImport. If this runs, the
+       cross-target approach (one binding for headless + Unity + any .NET client) is sound. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../src/JoltcSharp.csproj" />
+    <!-- The native must sit next to the host assembly for default DllImport resolution. -->
+    <None Include="../runtimes/osx/native/libjoltc.dylib" Link="libjoltc.dylib" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
